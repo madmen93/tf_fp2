@@ -1,0 +1,13 @@
+codigo_atencion,codigo_empresa,razon_social,codigo_trabajador,dni,fecha,tipo_examen,codigo_evaluacion,nombre_evaluacion,estado
+A001,E01,Constructora Andina SAC,T001,45871236,03/12/2026,preocupacional,EV01,Evaluacion medica,completada
+A001,E01,Constructora Andina SAC,T001,45871236,03/12/2026,preocupacional,EV02,Laboratorio,pendiente de realizacion
+A001,E01,Constructora Andina SAC,T001,45871236,03/12/2026,preocupacional,EV03,Audiometria,completada
+A001,E01,Constructora Andina SAC,T001,45871236,03/12/2026,preocupacional,EV04,Espirometria,pendiente de validacion
+A002,E01,Constructora Andina SAC,T002,70123456,04/12/2026,periodico,EV01,Evaluacion medica,completada
+A002,E01,Constructora Andina SAC,T002,70123456,04/12/2026,periodico,EV03,Audiometria,completada
+A003,E02,Textiles del Sur SAC,T003,12345678,05/12/2026,retiro,EV01,Evaluacion medica,pendiente de validacion
+A003,E02,Textiles del Sur SAC,T003,12345678,05/12/2026,retiro,EV02,Laboratorio,completada
+A004,E02,Textiles del Sur SAC,T004,1234,05/12/2026,retiro,EV01,Evaluacion medica,completada
+A005,E02,Textiles del Sur SAC,T005,98765432,31/02/2026,retiro,EV01,Evaluacion medica,completada
+A006,E02,Textiles del Sur SAC,T006,98765431,05/12/2026,retiro,EV01,Evaluacion medica,aprobada
+A001,E01,Constructora Andina SAC,T001,45871236,03/12/2026,preocupacional,EV01,Evaluacion medica,completada
