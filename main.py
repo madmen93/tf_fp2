@@ -8,7 +8,7 @@ from sistema import SistemaSeguimiento
 
 def pedir_texto(msg: str):
     while True:
-        valor = input(msg).strip()
+        valor = input(msg).strip().upper()
         if valor:
             return valor
         print("[ERROR] El dato no puede estar vacio.")
