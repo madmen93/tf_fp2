@@ -126,7 +126,25 @@ Registros leidos: 12 | validos: 8 | observados: 4
 | A002 | 100 % | Completa |
 | A003 | 50 % | En validación |
 
-El consolidado de E01 presenta un avance promedio de 75 %. Los cuatro registros observados corresponden a DNI inválido, fecha inválida, estado no permitido y evaluación duplicada. Se comprobó también la generación de un PDF. La versión revisada no incluye una suite automatizada de pruebas; estos resultados no certifican todas las reglas de negocio.
+El consolidado de E01 presenta un avance promedio de 75 %. Los cuatro registros observados corresponden a DNI inválido, fecha inválida, estado no permitido y evaluación duplicada. Se comprobó también la generación de un PDF.
+
+## Pruebas unitarias
+
+El proyecto incluye 36 pruebas con `unittest` (biblioteca estándar):
+
+| Archivo | Qué verifica | Pruebas |
+|---|---|---|
+| `test_modelo.py` | Avance, estado derivado, DNI oculto, motivos de pendiente (RN06, RN11, RN18, RN21–RN30, RN36) | 15 |
+| `test_servicios.py` | Importación CSV/TXT (Strategy), repositorio (Singleton), filtros, indicadores y reportes (Factory, polimorfismo, RN31–RN40) | 21 |
+
+Para ejecutarlas, desde la carpeta del proyecto:
+
+```bash
+pip install -r requirements.txt
+python -m unittest -v
+```
+
+Resultado esperado: `Ran 36 tests ... OK`.
 
 ## Privacidad, alcance y limitaciones
 
