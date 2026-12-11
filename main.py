@@ -6,9 +6,11 @@ from modelo import ErrorDeNegocio, EstadoAtencion, UsuarioAdministrativo
 from sistema import SistemaSeguimiento
 
 
-def pedir_texto(msg: str):
+def pedir_texto(msg: str, mayusculas: bool = True):
     while True:
-        valor = input(msg).strip().upper()
+        valor = input(msg).strip()
+        if mayusculas:
+            valor = valor.upper()
         if valor:
             return valor
         print("[ERROR] El dato no puede estar vacio.")
@@ -35,7 +37,7 @@ def encabezado(titulo: str):
 
 def opcion_importar(s: SistemaSeguimiento):
     encabezado("1. IMPORTAR Y VALIDAR ARCHIVO DE ATENCIONES")
-    ruta = pedir_texto("Ruta del archivo (.csv o .txt): ")
+    ruta = pedir_texto("Ruta del archivo (.csv o .txt): ", mayusculas=False)
     res = s.importar_archivo(ruta)
     print("[OK] Importacion finalizada.\n" + res.resumen())
     for o in res.observados:
@@ -64,7 +66,7 @@ def opcion_motivo(s: SistemaSeguimiento):
     for m in s.catalogo:
         print(f"  {m.obtener_codigo()}: {m.obtener_descripcion()}")
     cod_m = pedir_texto("Codigo del motivo: ").upper()
-    accion = pedir_texto("Accion requerida: ")
+    accion = pedir_texto("Accion requerida: ", mayusculas=False)
     s.registrar_motivo(cod_a, cod_e, cod_m, accion)
     print("[OK] Motivo registrado.")
 
